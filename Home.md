@@ -1,7 +1,6 @@
 #  Wiki проекта "Мастер битвы"
 
-![image](https://github.com/ManticGaga/Kung-Fu-New/assets/52761234/4d1f3e23-ec11-41ef-a86d-47a46496115b)
-
+![image](https://github.com/ManticGaga/Kung-Fu-New/assets/52761234/256589ec-b686-4527-96ed-0d57f26836ad)
 ***
 
 ## О проекте
